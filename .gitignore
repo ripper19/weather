@@ -1,0 +1,30 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ---- Virtual environments ----
+venv/
+.env/
+.venv/
+env/
+ENV/
+*.env
+
+# ---- Django ----
+db.sqlite3
+*.log
+media/
+staticfiles/admin
+*.pot
+*.py,cover
+*.mo
+
+# ---- IDE & Editor files ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
